@@ -48,6 +48,7 @@ Everything lives under `users/{uid}/` in the shared database.
 | `workouts` | Firma | One record per workout |
 | `bodyweight` | Firma | One record per weigh-in |
 | `tasks` | Utilis | One record per task or weekly goal (fields in Utilis's README) |
+| `routines` | Utilis | One record per repeating task: the pattern each week's copies are made from |
 
 Add a row here **before** a new app starts saving data.
 
