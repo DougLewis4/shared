@@ -47,6 +47,8 @@ Everything lives under `users/{uid}/` in the shared database.
 | *(the profile record itself)* | Firma | Custom exercises and other profile details |
 | `workouts` | Firma | One record per workout. **Utilis reads `date` (YYYY-MM-DD) and `cardio` (minutes) to count linked goals: keep those two fields as they are** |
 | `bodyweight` | Firma | One record per weigh-in |
+| `whoop` | Firma | One record per day, named by date (`2026-12-17`): `recovery` (%), `hrv` (ms), `restingHr`, `sleepHours`, `sleepPerformance` (%), `strain`, `calories`. Copied from WHOOP so other apps and devices can read it |
+| `whoopWorkouts` | Firma | One record per activity WHOOP recorded: `date`, `sport`, `minutes`, `strain`, `avgHr`, `maxHr`, `calories`, `distanceKm`. Kept apart from `workouts` so nothing is counted twice |
 | `tasks` | Utilis | One record per task or weekly goal (fields in Utilis's README) |
 | `routines` | Utilis | One record per repeating task: the pattern each week's copies are made from |
 
