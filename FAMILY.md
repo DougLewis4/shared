@@ -45,7 +45,7 @@ Everything lives under `users/{uid}/` in the shared database.
 | Folder | Owner | What's in it |
 |---|---|---|
 | *(the profile record itself)* | Firma | Custom exercises and other profile details |
-| `workouts` | Firma | One record per workout |
+| `workouts` | Firma | One record per workout. **Utilis reads `date` (YYYY-MM-DD) and `cardio` (minutes) to count linked goals: keep those two fields as they are** |
 | `bodyweight` | Firma | One record per weigh-in |
 | `tasks` | Utilis | One record per task or weekly goal (fields in Utilis's README) |
 | `routines` | Utilis | One record per repeating task: the pattern each week's copies are made from |
