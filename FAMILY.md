@@ -82,6 +82,26 @@ also shows Firma's statues, using its own copies of the five `statue-*.webp` pic
 Edit `theme.css` here and publish it. Both apps pick up the change within a load or two. Check both
 apps afterwards, because a mistake here shows up everywhere.
 
+## Design patterns
+
+Ideas that `theme.css` can't hold. Utilis's Tasks screen is the working example of all of them.
+
+- **Statue banner + pull-up card (phone):** the statue and the quote of the day stay still at the top,
+  and the content sits on a card you pull up over them. The card snaps back to the top only when you
+  are heading up, and it never pulls down past the statue's bottom edge.
+- **Glass card:** the card's top is see-through and blurred, so the statue shows through softly, and it
+  turns solid further down where the lists are, so text stays easy to read.
+- **Desktop banner:** the statue takes only the right-hand third, runs to the top and right edges of
+  the window, and fades into the page. The quote sits on the plain page to its left.
+- **Redraw the content, never the banner:** a tap redraws only the card. The statue fades in once,
+  when the app opens.
+- **Motion is quick and gentle:** about 0.3 s for slides (the week change), 1 s for the ring filling up.
+  Everything that moves stops when the phone is set to reduce motion.
+- **iPhone rule: text boxes use 16px text on phones.** Anything smaller and iPhone zooms the page in
+  while you type.
+- **iPhone rule: no blur filter (`backdrop-filter`) on the fixed header bar.** iPhone Safari can leave
+  it stuck and smear the logo. Use a nearly solid dark background instead.
+
 ## Changing the security rules
 
 Edit the rules in the Firebase console (Firestore Database → Rules → Publish), then paste the same
