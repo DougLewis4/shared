@@ -55,8 +55,11 @@ Everything lives under `users/{uid}/` in the shared database.
 Add a row here **before** a new app starts saving data.
 
 **Shared quote of the day:** Firma and Utilis both read the quote list from `shared/quotes.js`, so
-they always show the same quote on the same day. Edit the list there, never inside an app. Utilis
-also shows Firma's statues, using its own copies of the five `statue-*.webp` pictures.
+they always show the same quote on the same day. Edit the list there, never inside an app. The
+statue of the day comes from the same file (`statueNumber`), so both apps show the same statue too.
+Each app keeps its own copies of the five `statue-*.webp` pictures, listed in the same order.
+After changing `quotes.js`, raise the `?v=` number where each app imports it, so phones holding an
+offline copy fetch the new one.
 
 ---
 

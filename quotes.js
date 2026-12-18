@@ -29,5 +29,9 @@ export function dayNumber() {
 // The quote for today: Firma's welcome screen, and Utilis all day
 export function morningQuote() { return QUOTES[dayNumber() % QUOTES.length]; }
 
+// The statue of the day. Both apps list the same five statues in the same order
+// (images/statue-*.webp), so passing the list's length gives both apps the same picture.
+export function statueNumber(count) { return (dayNumber() + 2) % count; }
+
 // Firma's end-of-workout quote, offset by half the list so it never matches the morning one
 export function closingQuote() { return QUOTES[(dayNumber() + Math.floor(QUOTES.length / 2)) % QUOTES.length]; }
